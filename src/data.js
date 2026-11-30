@@ -7,9 +7,8 @@ export const profile = {
   email: "Galaod72@gmail.com",
   phone: "+966 50 650 2736",
   location: "Makkah, Saudi Arabia",
-  // Add your real profile URLs here before publishing.
-  linkedin: "",
-  github: "",
+  linkedin: "https://www.linkedin.com/in/gala-aldossary-4061b01b7",
+  github: "https://github.com/galaod72-ui",
 };
 
 export const skills = [
@@ -19,7 +18,7 @@ export const skills = [
   },
   {
     title: "Software & Backend",
-    items: ["C#", "ASP.NET Core", "Entity Framework Core", "REST API Integration"],
+    items: ["C#", "Python", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
   },
   {
     title: "AI & Computer Vision",
@@ -32,6 +31,10 @@ export const skills = [
   {
     title: "Databases & Tools",
     items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+  },
+  {
+    title: "3D & Simulation",
+    items: ["Unity", "Blender", "3D Modeling"],
   },
   {
     title: "Data & Productivity",
@@ -86,7 +89,7 @@ export const projects = [
     ],
   },
   {
-    number: "06",
+    number: "04",
     name: "Smart Solutions Portal",
     category: "Government Digital Solutions",
     type: "Holy Makkah Municipality · In Progress",
@@ -102,7 +105,7 @@ export const projects = [
     ],
   },
   {
-    number: "04",
+    number: "05",
     name: "Mukhtabar | مختبر",
     type: "Academic 3D Simulation Project",
     category: "3D Interactive & Simulation",
@@ -118,7 +121,7 @@ export const projects = [
     ],
   },
   {
-    number: "05",
+    number: "06",
     name: "MRAAP | مرآب",
     type: "System Analysis & Smart Parking Project",
     category: "Smart Mobility & System Design",
@@ -139,6 +142,25 @@ export const projects = [
       "Specified automated entry/exit verification via license plate scanning, barrier control, sensor status monitoring, admin management, and test plans.",
     ],
   },
+  {
+    number: "07",
+    name: "Personal Portfolio",
+    category: "Frontend & Design",
+    type: "Personal Project",
+    description:
+      "A bilingual (English/Arabic) portfolio with RTL support, light/dark themes, and project galleries, designed and built from scratch.",
+    technologies: ["React", "Vite", "CSS", "Responsive Design", "RTL"],
+    accent: "violet",
+    status: "Complete",
+    // Replace with your deployed site URL (e.g. https://your-name.netlify.app) once published.
+    liveUrl: "https://github.com/galaod72-ui/Gala-Aldossary---Portfolio",
+    image: "/projects/portfolio/portfolio-banner.png",
+    details: [
+      "Designed a custom visual identity based on my logo palette.",
+      "Implemented full Arabic/English switching with RTL layout.",
+      "Built accessible modals, galleries, and a light/dark theme.",
+    ],
+  },
 ];
 
 export const certifications = [
@@ -150,7 +172,7 @@ export const certifications = [
     context: "Minor / Sub-Track",
     period: "Academic Track",
     accent: "violet",
-    image: "public/certifications/kau-ai.jpeg", 
+    image: "/certifications/kau-ai.jpeg",
     credentialUrl: "",
     description:
       "Completed the Artificial Intelligence sub-track at King Abdulaziz University, building foundations in intelligent systems, data-driven modeling, and AI applications.",
@@ -167,7 +189,7 @@ export const certifications = [
     context: "Oracle Cloud Certification",
     period: "Rel 1",
     accent: "rose",
-    image: "public/certifications/oracle-scm.jpeg", 
+    image: "/certifications/oracle-scm.jpeg",
     credentialUrl: "",
     description:
       "Oracle certification covering core supply chain management business processes, workflows, and operational essentials across Oracle Fusion Cloud Applications (Release 1).",
@@ -184,7 +206,7 @@ export const certifications = [
     context: "Licensing & Training Center for Workers in the Guests of Rahman Service Sector",
     period: "Training Program",
     accent: "blue",
-    image: "public/certifications/hajj-service.jpeg", 
+    image: "/certifications/hajj-service.jpeg",
     credentialUrl: "",
     description:
       "Completed the specialized training program for serving the Guests of Rahman through the Licensing & Training Center for Workers in the Guests of Rahman Service Sector at the Ministry of Hajj and Umrah.",
@@ -315,7 +337,7 @@ export const translations = {
         eyebrow: "الاعتمادات والبرامج",
         title: "الشهادات والدورات",
         description:
-          "شهادات البرامج التدريبية والاعتمادات المهنية، مع جاهزية كاملة لإضافة صور الشهادات لاحقاً.",
+          "شهادات البرامج التدريبية والاعتمادات المهنية.",
       },
       education: {
         index: "06",
@@ -376,7 +398,7 @@ export const translations = {
       },
       {
         title: "البرمجيات والواجهة الخلفية",
-        items: ["C#", "ASP.NET Core", "Entity Framework Core", "REST API Integration"],
+        items: ["C#", "Python", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
       },
       {
         title: "الذكاء الاصطناعي والرؤية الحاسوبية",
@@ -389,6 +411,10 @@ export const translations = {
       {
         title: "قواعد البيانات والأدوات",
         items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+      },
+      {
+        title: "المحاكاة والرسوم ثلاثية الأبعاد",
+        items: ["Unity", "Blender", "3D Modeling"],
       },
       {
         title: "البيانات والإنتاجية",
@@ -498,6 +524,17 @@ export const translations = {
           "نمذجة مسارات النظام وهيكليته باستخدام مخططات Use Case و UML Class و Sequence و State و Activity.",
           "تصميم تدفقات البحث عن المواقف، الحجز، التعديل أو الإلغاء، الخدمات الإضافية، الدفع المسبق والنهائي (Apple Pay وبطاقات الائتمان)، ونقاط الولاء.",
           "تحديد التحقق الآلي للدخول والخروج عبر مسح اللوحات، التحكم بالحواجز، مراقبة حالة المستشعرات، إدارة النظام، وخطط الاختبار.",
+        ],
+      },
+      "Personal Portfolio": {
+        category: "تطوير الواجهات والتصميم",
+        type: "مشروع شخصي",
+        description:
+          "موقع بورتفوليو ثنائي اللغة (عربي/إنجليزي) يدعم الاتجاه من اليمين لليسار والوضعين الفاتح والداكن ومعارض الصور، صُمم وبُني من الصفر.",
+        details: [
+          "تصميم هوية بصرية مخصصة مستوحاة من ألوان الشعار.",
+          "تنفيذ التبديل الكامل بين العربية والإنجليزية مع دعم RTL.",
+          "بناء نوافذ منبثقة ومعارض صور ووضع فاتح/داكن بسهولة وصول.",
         ],
       },
     },

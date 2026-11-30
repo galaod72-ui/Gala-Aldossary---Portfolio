@@ -681,7 +681,7 @@ function App() {
                   </a>
                 )}
                 {profile.linkedin && (
-                  <a href={profile.linkedin} target="_blank" rel="noreferrer">
+                  <a href={profile.linkedin} target="www.linkedin.com/in/gala-aldossary-4061b01b7" rel="noreferrer">
                     <ExternalLink size={17} /> {t("LinkedIn", arData.linkedin)}
                   </a>
                 )}
