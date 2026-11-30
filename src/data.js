@@ -1,0 +1,551 @@
+export const profile = {
+  name: "Gala Aldossary",
+  role: "Computer Science Graduate",
+  tagline: "Frontend & Software Development | AI Integration",
+  intro:
+    "I build user-centered digital experiences and intelligent applications by combining modern frontend technologies, software development, and artificial intelligence.",
+  email: "Galaod72@gmail.com",
+  phone: "+966 50 650 2736",
+  location: "Makkah, Saudi Arabia",
+  // Add your real profile URLs here before publishing.
+  linkedin: "",
+  github: "",
+};
+
+export const skills = [
+  {
+    title: "Frontend Development",
+    items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS"],
+  },
+  {
+    title: "Software & Backend",
+    items: ["C#", "ASP.NET Core", "Entity Framework Core", "REST API Integration"],
+  },
+  {
+    title: "AI & Computer Vision",
+    items: ["Artificial Intelligence", "Google Gemini API", "OpenCV", "Computer Vision"],
+  },
+  {
+    title: "Mobile Development",
+    items: ["Flutter", "Dart", "Firebase"],
+  },
+  {
+    title: "Databases & Tools",
+    items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+  },
+  {
+    title: "Data & Productivity",
+    items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
+  },
+];
+
+export const projects = [
+  {
+    number: "01",
+    name: "VIORA",
+    category: "AI Interview Simulator",
+    type: "Graduation Project",
+    description:
+      "An AI-powered interview simulation platform that provides interactive interview experiences and evaluates users’ responses.",
+    technologies: ["React", "JavaScript", "CSS", "FastAPI", "Firebase", "GPT-4o mini", "Whisper"],
+    accent: "violet",
+    details: [
+      "Interactive interview simulation experience.",
+      "Speech-to-text integration using Whisper.",
+      "AI-based response analysis and evaluation.",
+    ],
+  },
+  {
+    number: "02",
+    name: "SAWWAH",
+    category: "AI-Powered Tourism Application",
+    type: "Technical Lead & Main Developer · StartSmart Competition",
+    description:
+      "An AI-powered tourism mobile application designed to deliver personalized tourism experiences and location-based discovery.",
+    technologies: ["Flutter", "Dart", "Firebase", "Google Places API", "Google Gemini API", "Cloudflare"],
+    accent: "rose",
+    details: [
+      "AI-powered tourism interactions.",
+      "Location-based services and discovery.",
+      "Mobile application development and Firebase integration.",
+    ],
+  },
+  {
+    number: "03",
+    name: "Autonomous Vehicle Tracker",
+    category: "AI & Computer Vision",
+    type: "KACST Summer Training Project",
+    description:
+      "A computer vision project focused on vehicle tracking, image processing, and AI-based system development.",
+    technologies: ["Python", "ROS2", "OpenCV", "Computer Vision"],
+    accent: "blue",
+    details: [
+      "Vehicle tracking using computer vision techniques.",
+      "Image processing with OpenCV.",
+      "Exploration of robotics integration using ROS2.",
+    ],
+  },
+  {
+    number: "06",
+    name: "Smart Solutions Portal",
+    category: "Government Digital Solutions",
+    type: "Holy Makkah Municipality · In Progress",
+    description:
+      "Contributing to the redesign of administrative interfaces for the Holy Makkah Municipality Smart Solutions Portal, following National Design System (NDS) standards.",
+    technologies: ["HTML", "CSS", "JavaScript", "NDS"],
+    accent: "plum",
+    status: "In Progress",
+    details: [
+      "Redesigning government portal interfaces and administrative dashboards.",
+      "Applying NDS components and styling standards.",
+      "Improving consistency, usability, and accessibility across interfaces.",
+    ],
+  },
+  {
+    number: "04",
+    name: "Mukhtabar | مختبر",
+    type: "Academic 3D Simulation Project",
+    category: "3D Interactive & Simulation",
+    accent: "violet",
+    status: "Completed",
+    description:
+      "Interactive 3D virtual science lab designed for high school students to conduct curriculum-aligned experiments and explore scientific concepts in a safe, engaging digital environment.",
+    technologies: ["Unity", "Blender", "C#", "3D Modeling", "Physics Simulation"],
+    details: [
+      "Designed 3D lab equipment, environments, and a lab character using Blender.",
+      "Built interactive scenes, animations, and physics behaviors in Unity controlled via C# scripts.",
+      "Included virtual setups for friction, light reflection and refraction, frequency and pendulum, dye separation, metal reactions with acids, and water analysis.",
+    ],
+  },
+  {
+    number: "05",
+    name: "MRAAP | مرآب",
+    type: "System Analysis & Smart Parking Project",
+    category: "Smart Mobility & System Design",
+    accent: "blue",
+    status: "Complete",
+    description:
+      "Smart parking reservation and guidance platform designed to help drivers find available spots quickly, save time, and reduce traffic congestion through mobile booking, Google Maps location tracking, sensors, and license plate scanning.",
+    technologies: [
+      "UML Modeling",
+      "Use Case & Sequence Diagrams",
+      "Google Maps Integration",
+      "Smart Sensors & LPR",
+      "Black-Box Testing",
+    ],
+    details: [
+      "Modeled system workflows and architecture using Use Case, UML Class, Sequence, State, and Activity diagrams.",
+      "Designed parking search, reservation, modification/cancellation, extra services, pre-payment and final payment (Apple Pay & Credit Card), and loyalty points flows.",
+      "Specified automated entry/exit verification via license plate scanning, barrier control, sensor status monitoring, admin management, and test plans.",
+    ],
+  },
+];
+
+export const certifications = [
+  {
+    id: "kau-ai-track",
+    number: "01",
+    name: "Completion of Artificial Intelligence Track",
+    issuer: "King Abdulaziz University",
+    context: "Minor / Sub-Track",
+    period: "Academic Track",
+    accent: "violet",
+    image: "public/certifications/kau-ai.jpeg", 
+    credentialUrl: "",
+    description:
+      "Completed the Artificial Intelligence sub-track at King Abdulaziz University, building foundations in intelligent systems, data-driven modeling, and AI applications.",
+    highlights: [
+      "Completed academic coursework and requirements for the AI sub-track.",
+      "Strengthened foundational knowledge in artificial intelligence concepts and practical problem solving.",
+    ],
+  },
+  {
+    id: "oracle-scm-rel1",
+    number: "02",
+    name: "Oracle Fusion Cloud Applications SCM Process Essentials Certified - Rel 1",
+    issuer: "Oracle",
+    context: "Oracle Cloud Certification",
+    period: "Rel 1",
+    accent: "rose",
+    image: "public/certifications/oracle-scm.jpeg", 
+    credentialUrl: "",
+    description:
+      "Oracle certification covering core supply chain management business processes, workflows, and operational essentials across Oracle Fusion Cloud Applications (Release 1).",
+    highlights: [
+      "Demonstrates understanding of end-to-end Supply Chain Management (SCM) cloud processes.",
+      "Covers core operational flows, configuration concepts, and Release 1 essentials.",
+    ],
+  },
+  {
+    id: "hajj-pilgrim-service",
+    number: "03",
+    name: "Worker in Serving the Guests of Rahman Training Program",
+    issuer: "Ministry of Hajj and Umrah",
+    context: "Licensing & Training Center for Workers in the Guests of Rahman Service Sector",
+    period: "Training Program",
+    accent: "blue",
+    image: "public/certifications/hajj-service.jpeg", 
+    credentialUrl: "",
+    description:
+      "Completed the specialized training program for serving the Guests of Rahman through the Licensing & Training Center for Workers in the Guests of Rahman Service Sector at the Ministry of Hajj and Umrah.",
+    highlights: [
+      "Issued by the Ministry of Hajj and Umrah — Licensing & Training Center for Workers in the Guests of Rahman Service Sector.",
+      "Focused on field readiness, hospitality standards, and supporting pilgrims effectively.",
+    ],
+  },
+];
+
+export const experience = [
+  {
+    role: "Computer Engineer – Tamheer Program",
+    organization: "Holy Makkah Municipality",
+    location: "Makkah, Saudi Arabia",
+    period: "Aug 2026 – Present",
+    points: [
+      "Redesigning government web portals and administrative dashboards using HTML, CSS, and JavaScript, following NDS standards.",
+      "Implementing user-centered and accessible interfaces with a focus on visual consistency and usability.",
+      "Gaining hands-on training in Angular and NGXS for frontend application development.",
+      "Learning Docker and Docker Compose for containerization and development environment management.",
+    ],
+  },
+  {
+    role: "Seasonal Field Operations Assistant – Hajj Season",
+    organization: "Ikram Al Dayf Company",
+    location: "Makkah, Saudi Arabia",
+    period: "May 2026 – Jun 2026",
+    points: [
+      "Supported pilgrims and assisted with field operations across the holy sites during the Hajj season.",
+      "Coordinated with field teams and supported day-to-day operational activities.",
+      "Addressed on-site challenges and supported service quality in a fast-paced environment.",
+    ],
+  },
+  {
+    role: "Summer Trainee",
+    organization: "King Abdulaziz City for Science and Technology (KACST)",
+    location: "Riyadh, Saudi Arabia",
+    period: "Jun 2025 – Aug 2025",
+    points: [
+      "Contributed to an AI and Computer Vision project focused on vehicle tracking.",
+      "Applied ROS2 and OpenCV for image processing and system development.",
+      "Collaborated with researchers and engineers on implementing and testing AI-based solutions.",
+    ],
+  },
+];
+
+export const education = {
+  degree: "Bachelor’s Degree in Computer Science",
+  institution: "King Abdulaziz University",
+  location: "Jeddah, Saudi Arabia",
+  period: "2022 – 2026",
+  gpa: "4.60 / 5.00",
+  coursework:
+    "Software Engineering, Database Systems, Project Management, Information Security, Artificial Intelligence, and Computer Networks.",
+};
+
+export const translations = {
+  ar: {
+    nav: [
+      ["نبذة عني", "about"],
+      ["المهارات", "skills"],
+      ["الخبرات", "experience"],
+      ["المشاريع", "projects"],
+      ["الشهادات", "certifications"],
+      ["التعليم", "education"],
+    ],
+    navCta: "تواصل معي",
+    brandAria: "الصفحة الرئيسية لغلا الدوسري",
+    brandName: "غلا الدوسري",
+    openNav: "فتح القائمة",
+    closeNav: "إغلاق القائمة",
+    heroBadge: "علوم الحاسب · تطوير الواجهات · الذكاء الاصطناعي",
+    heroFirstName: "غلا",
+    heroLastName: "الدوسري",
+    profile: {
+      name: "غلا الدوسري",
+      role: "خريجة علوم حاسب",
+      tagline: "تطوير الواجهات والبرمجيات | تكامل الذكاء الاصطناعي",
+      intro:
+        "أبني تجارب رقمية تركز على المستخدم وتطبيقات ذكية من خلال الجمع بين تقنيات الواجهات الحديثة، تطوير البرمجيات، والذكاء الاصطناعي.",
+      location: "مكة المكرمة، المملكة العربية السعودية",
+    },
+    exploreWork: "استكشف أعمالي",
+    viewCv: "عرض السيرة الذاتية",
+    github: "GitHub",
+    linkedin: "LinkedIn",
+    email: "البريد الإلكتروني",
+    bentoTag: "ملف الأعمال // 2026",
+    bentoTitle: "تصميم · تطوير · ابتكار",
+    featuredProjects: "مشاريع مختارة",
+    academicGpa: "المعدل التراكمي",
+    coreFocus: "الاهتمامات الأساسية",
+    focusPills: [
+      "هندسة الواجهات",
+      "واجهات NDS",
+      "الذكاء الاصطناعي والرؤية الحاسوبية",
+      "تطبيقات الجوال",
+    ],
+    sections: {
+      about: {
+        index: "01",
+        eyebrow: "نبذة عني",
+        title: "من تصميم التجربة إلى بناء النظام المتكامل.",
+      },
+      skills: {
+        index: "02",
+        eyebrow: "الأدوات التقنية",
+        title: "المهارات والتقنيات",
+        description:
+          "مجموعة متنامية من الأدوات في تطوير الواجهات، هندسة البرمجيات، الذكاء الاصطناعي، وتطبيقات الجوال.",
+      },
+      experience: {
+        index: "03",
+        eyebrow: "المسيرة والتدريب",
+        title: "الخبرات",
+        description: "محطات عملية وتدريبية ساهمت في تطوير مهاراتي التقنية والمهنية.",
+      },
+      projects: {
+        index: "04",
+        eyebrow: "أعمال مختارة",
+        title: "مشاريع أعتز بها.",
+        description:
+          "مجموعة من المشاريع الأكاديمية والتقنية والعملية في البرمجيات، الذكاء الاصطناعي، والتجارب الرقمية.",
+      },
+      certifications: {
+        index: "05",
+        eyebrow: "الاعتمادات والبرامج",
+        title: "الشهادات والدورات",
+        description:
+          "شهادات البرامج التدريبية والاعتمادات المهنية، مع جاهزية كاملة لإضافة صور الشهادات لاحقاً.",
+      },
+      education: {
+        index: "06",
+        eyebrow: "الخلفية الأكاديمية",
+        title: "التعليم",
+      },
+    },
+    aboutQuote:
+      "أحوّل المتطلبات التقنية المعقدة إلى منتجات رقمية مستقرة وسهلة الاستخدام وفق أعلى معايير الجودة والتصميم.",
+    aboutQuoteTag: "تجربة المستخدم · الأنظمة المتكاملة · معايير NDS",
+    aboutStory: [
+      "خريجة علوم حاسب من جامعة الملك عبدالعزيز بمعدل 4.60/5، تجمع بين هندسة الواجهات وبناء التطبيقات الذكية. أعمل ضمن برنامج تمهير في أمانة العاصمة المقدسة على إعادة تصميم واجهات البوابات ولوحات التحكم وفق معايير النظام الوطني للتصميم (NDS) مع عناية بالتفاصيل والاتساق البصري وسهولة الوصول، إلى جانب خبرتي العملية في الرؤية الحاسوبية وتطوير الأنظمة.",
+      "أهتم بتحويل الأنظمة المعقدة إلى تجارب واضحة ومباشرة؛ سواء في قيادة تطوير تطبيق سواح السياحي المدعوم بالذكاء الاصطناعي وتكامل الخرائط والخدمات السحابية، أو بناء منصة VIORA لمحاكاة المقابلات، أو العمل على تتبع المركبات في KACST. أحب التفاصيل الدقيقة، وأتعلم بسرعة، وأبني حلولًا تخدم المستخدم وتصمد أمام الواقع.",
+    ],
+    filterAll: "الكل",
+    filterAria: "تصفية المشاريع",
+    exploreProject: "استكشاف المشروع",
+    viewCertificate: "عرض الشهادة",
+    certificateSlotLabel: "مكان مخصص لصورة الشهادة",
+    certificatePendingImage: "سيتم إرفاق صورة هذه الشهادة هنا قريباً.",
+    statusComplete: "مكتمل",
+    statusInProgress: "قيد التنفيذ",
+    relevantCoursework: "المقررات ذات الصلة:",
+    gpaLabel: "المعدل",
+    contact: {
+      eyebrow: "07 · لنتواصل",
+      title: "هل لديك مشروع أو فرصة مناسبة؟",
+      subtitle: "يسعدني التواصل ومناقشة كيف يمكنني المساهمة.",
+      getInTouch: "تواصل الآن",
+      copyEmail: "نسخ البريد",
+      copied: "تم النسخ!",
+      copiedToast: "تم نسخ البريد الإلكتروني إلى الحافظة",
+      copyAria: "نسخ عنوان البريد الإلكتروني",
+    },
+    footerText: "صُمم وبُني بعناية · ©",
+    backTop: "العودة للأعلى ↑",
+    modal: {
+      projectPrefix: "مشروع",
+      closeAria: "إغلاق تفاصيل المشروع",
+      visitLive: "زيارة التطبيق المباشر",
+      gallery: "معرض الصور",
+      highlights: "أبرز التفاصيل",
+      technologies: "التقنيات المستخدمة",
+      previewAria: "معاينة",
+      screenshotAlt: "لقطة شاشة",
+    },
+    lightbox: {
+      dialogAria: "معاينة الصورة المكبرة",
+      closeAria: "إغلاق الصورة المكبرة",
+      prevAria: "الصورة السابقة",
+      nextAria: "الصورة التالية",
+      fallbackAlt: "صورة المعاينة",
+    },
+    skills: [
+      {
+        title: "تطوير الواجهات",
+        items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS"],
+      },
+      {
+        title: "البرمجيات والواجهة الخلفية",
+        items: ["C#", "ASP.NET Core", "Entity Framework Core", "REST API Integration"],
+      },
+      {
+        title: "الذكاء الاصطناعي والرؤية الحاسوبية",
+        items: ["Artificial Intelligence", "Google Gemini API", "OpenCV", "Computer Vision"],
+      },
+      {
+        title: "تطوير الجوال",
+        items: ["Flutter", "Dart", "Firebase"],
+      },
+      {
+        title: "قواعد البيانات والأدوات",
+        items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+      },
+      {
+        title: "البيانات والإنتاجية",
+        items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
+      },
+    ],
+    experience: [
+      {
+        role: "مهندسة حاسب – برنامج تمهير",
+        organization: "أمانة العاصمة المقدسة",
+        location: "مكة المكرمة، المملكة العربية السعودية",
+        period: "أغسطس 2026 – حتى الآن",
+        points: [
+          "إعادة تصميم البوابات الإلكترونية الحكومية ولوحات التحكم الإدارية باستخدام HTML و CSS و JavaScript وفق معايير NDS.",
+          "تنفيذ واجهات تركز على المستخدم وسهولة الوصول مع الاهتمام بالاتساق البصري وقابلية الاستخدام.",
+          "اكتساب خبرة عملية في Angular و NGXS لتطوير تطبيقات الواجهات الأمامية.",
+          "تعلّم Docker و Docker Compose لإدارة الحاويات وبيئات التطوير.",
+        ],
+      },
+      {
+        role: "مساعد عمليات ميدانية موسمي – موسم الحج",
+        organization: "شركة إكرام الضيف",
+        location: "مكة المكرمة، المملكة العربية السعودية",
+        period: "مايو 2026 – يونيو 2026",
+        points: [
+          "دعم الحجاج والمساعدة في العمليات الميدانية في المشاعر المقدسة خلال موسم الحج.",
+          "التنسيق مع الفرق الميدانية ودعم الأنشطة التشغيلية اليومية.",
+          "معالجة التحديات الميدانية ودعم جودة الخدمة في بيئة سريعة الإيقاع.",
+        ],
+      },
+      {
+        role: "متدربة صيفية",
+        organization: "مدينة الملك عبدالعزيز للعلوم والتقنية (KACST)",
+        location: "الرياض، المملكة العربية السعودية",
+        period: "يونيو 2025 – أغسطس 2025",
+        points: [
+          "المساهمة في مشروع للذكاء الاصطناعي والرؤية الحاسوبية يركز على تتبع المركبات.",
+          "تطبيق ROS2 و OpenCV لمعالجة الصور وتطوير النظام.",
+          "التعاون مع الباحثين والمهندسين في تنفيذ واختبار الحلول المعتمدة على الذكاء الاصطناعي.",
+        ],
+      },
+    ],
+    projects: {
+      VIORA: {
+        category: "محاكي مقابلات بالذكاء الاصطناعي",
+        type: "مشروع التخرج",
+        description:
+          "منصة محاكاة مقابلات مدعومة بالذكاء الاصطناعي تقدم تجربة مقابلات تفاعلية وتقيّم إجابات المستخدمين.",
+        details: [
+          "تجربة محاكاة مقابلات تفاعلية.",
+          "تحويل الصوت إلى نص باستخدام Whisper.",
+          "تحليل وتقييم الإجابات بالاعتماد على الذكاء الاصطناعي.",
+        ],
+      },
+      SAWWAH: {
+        category: "تطبيق سياحي مدعوم بالذكاء الاصطناعي",
+        type: "قائدة تقنية ومطورة رئيسية · مسابقة StartSmart",
+        description:
+          "تطبيق سياحي للجوال يعتمد على الذكاء الاصطناعي لتقديم تجارب سياحية مخصصة واستكشاف المواقع.",
+        details: [
+          "تفاعلات سياحية مدعومة بالذكاء الاصطناعي.",
+          "خدمات واستكشاف معتمد على الموقع.",
+          "تطوير تطبيق الجوال والربط مع Firebase.",
+        ],
+      },
+      "Autonomous Vehicle Tracker": {
+        category: "الذكاء الاصطناعي والرؤية الحاسوبية",
+        type: "مشروع التدريب الصيفي في KACST",
+        description:
+          "مشروع رؤية حاسوبية يركز على تتبع المركبات، معالجة الصور، وتطوير الأنظمة الذكية.",
+        details: [
+          "تتبع المركبات باستخدام تقنيات الرؤية الحاسوبية.",
+          "معالجة الصور باستخدام OpenCV.",
+          "استكشاف التكامل مع الروبوتات باستخدام ROS2.",
+        ],
+      },
+      "Smart Solutions Portal": {
+        category: "الحلول الرقمية الحكومية",
+        type: "أمانة العاصمة المقدسة · قيد التنفيذ",
+        description:
+          "المساهمة في إعادة تصميم الواجهات الإدارية لبوابة الحلول الذكية بأمانة العاصمة المقدسة وفق معايير النظام الوطني للتصميم (NDS).",
+        details: [
+          "إعادة تصميم واجهات البوابة الحكومية ولوحات التحكم الإدارية.",
+          "تطبيق مكونات ومعايير تنسيق NDS.",
+          "تحسين الاتساق وسهولة الاستخدام وإمكانية الوصول عبر الواجهات.",
+        ],
+      },
+      "Mukhtabar | مختبر": {
+        name: "مختبر | Mukhtabar",
+        type: "مشروع محاكاة ثلاثي الأبعاد أكاديمي",
+        category: "تفاعل ومحاكاة ثلاثية الأبعاد",
+        description:
+          "مختبر علوم افتراضي تفاعلي ثلاثي الأبعاد مصمم لطلاب المرحلة الثانوية لإجراء تجارب متوافقة مع المنهج واستكشاف المفاهيم العلمية في بيئة رقمية آمنة وجذابة.",
+        details: [
+          "تصميم معدات المختبر والبيئات ثلاثية الأبعاد وشخصية المختبر باستخدام Blender.",
+          "بناء المشاهد التفاعلية والرسوم المتحركة وسلوكيات الفيزياء في Unity عبر أكواد C#.",
+          "تضمين تجارب افتراضية للاحتكاك، انعكاس وانكسار الضوء، التردد والبندول، فصل الأصباغ، تفاعل المعادن مع الأحماض، وتحليل المياه.",
+        ],
+      },
+      "MRAAP | مرآب": {
+        name: "مرآب | MRAAP",
+        type: "مشروع تحليل أنظمة ومواقف ذكية",
+        category: "التنقل الذكي وتصميم الأنظمة",
+        description:
+          "منصة حجز وإرشاد للمواقف الذكية لمساعدة السائقين على إيجاد المواقف المتاحة بسرعة وتوفير الوقت وتقليل الازدحام المروري عبر الحجز من الجوال، تتبع الموقع بخرائط Google، المستشعرات، ومسح اللوحات.",
+        details: [
+          "نمذجة مسارات النظام وهيكليته باستخدام مخططات Use Case و UML Class و Sequence و State و Activity.",
+          "تصميم تدفقات البحث عن المواقف، الحجز، التعديل أو الإلغاء، الخدمات الإضافية، الدفع المسبق والنهائي (Apple Pay وبطاقات الائتمان)، ونقاط الولاء.",
+          "تحديد التحقق الآلي للدخول والخروج عبر مسح اللوحات، التحكم بالحواجز، مراقبة حالة المستشعرات، إدارة النظام، وخطط الاختبار.",
+        ],
+      },
+    },
+    certifications: {
+      "kau-ai-track": {
+        name: "شهادة إتمام مسار الذكاء الاصطناعي",
+        issuer: "جامعة الملك عبدالعزيز",
+        context: "مسار فرعي",
+        period: "مسار أكاديمي",
+        description:
+          "إتمام مسار الذكاء الاصطناعي كمسار فرعي في جامعة الملك عبدالعزيز وبناء أساس متين في الأنظمة الذكية وتطبيقات الذكاء الاصطناعي.",
+        highlights: [
+          "إتمام متطلبات ومقررات المسار الفرعي للذكاء الاصطناعي.",
+          "تعزيز الفهم التطبيقي لمفاهيم الذكاء الاصطناعي وبناء الحلول البرمجية.",
+        ],
+      },
+      "oracle-scm-rel1": {
+        name: "Oracle Fusion Cloud Applications SCM Process Essentials Certified - Rel 1",
+        issuer: "أوراكل (Oracle)",
+        context: "اعتماد تقني من أوراكل",
+        period: "الإصدار الأول Rel 1",
+        description:
+          "شهادة معتمدة من أوراكل تغطي أساسيات عمليات إدارة سلسلة الإمداد (SCM) ومسارات العمل في تطبيقات أوراكل السحابية (Rel 1).",
+        highlights: [
+          "إلمام بعمليات سلسلة الإمداد (SCM) المتكاملة في تطبيقات Oracle Fusion Cloud.",
+          "تغطية أساسيات التشغيل والإجراءات المعتمدة في الإصدار Rel 1.",
+        ],
+      },
+      "hajj-pilgrim-service": {
+        name: "شهادة برنامج تدريبي: العامل في خدمة ضيوف الرحمن",
+        issuer: "وزارة الحج والعمرة",
+        context: "مركز ترخيص وتدريب العاملين بقطاع خدمة ضيوف الرحمن",
+        period: "برنامج تدريبي",
+        description:
+          "إتمام البرنامج التدريبي للعامل في خدمة ضيوف الرحمن عبر مركز ترخيص وتدريب العاملين بقطاع خدمة ضيوف الرحمن التابع لوزارة الحج والعمرة.",
+        highlights: [
+          "مقدمة من وزارة الحج والعمرة — مركز ترخيص وتدريب العاملين بقطاع خدمة ضيوف الرحمن.",
+          "تعزيز الجاهزية الميدانية وجودة خدمة ضيوف الرحمن والعمل وفق المعايير المعتمدة.",
+        ],
+      },
+    },
+    education: {
+      degree: "بكالوريوس في علوم الحاسب",
+      institution: "جامعة الملك عبدالعزيز",
+      location: "جدة، المملكة العربية السعودية",
+      gpa: "4.60 / 5.00",
+      coursework:
+        "هندسة البرمجيات، نظم قواعد البيانات، إدارة المشاريع، أمن المعلومات، الذكاء الاصطناعي، وشبكات الحاسب.",
+    },
+  },
+};
