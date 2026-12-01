@@ -665,7 +665,7 @@ function App() {
                 </a>
                 <a
                   className="button button-secondary"
-                  href="/GalaAldossary-CV.pdf"
+                  href="public/GalaAldossary-CV.pdf"
                   target="_blank"
                   rel="noreferrer"
                 >
