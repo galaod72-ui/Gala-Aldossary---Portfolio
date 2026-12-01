@@ -14,15 +14,15 @@ export const profile = {
 export const skills = [
   {
     title: "Frontend Development",
-    items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS"],
+    items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS", "Vite", "Responsive Design"],
   },
   {
     title: "Software & Backend",
-    items: ["C#", "Python", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
+    items: ["C#", "Python", "Java", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
   },
   {
     title: "AI & Computer Vision",
-    items: ["Artificial Intelligence", "Google Gemini API", "OpenCV", "Computer Vision"],
+    items: ["Artificial Intelligence", "Google Gemini API", "Google Places API", "OpenCV", "Computer Vision", "ROS2", "AprilTag"],
   },
   {
     title: "Mobile Development",
@@ -40,6 +40,10 @@ export const skills = [
     title: "Data & Productivity",
     items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
   },
+  {
+    title: "Soft Skills",
+    items: ["Problem-solving", "Communication", "Teamwork", "Adaptability"],
+  },
 ];
 
 export const projects = [
@@ -47,7 +51,7 @@ export const projects = [
     number: "01",
     name: "VIORA",
     category: "AI Interview Simulator",
-    type: "Graduation Project",
+    type: "Graduation Project · Frontend Developer",
     description:
       "An AI-powered interview simulation platform that provides interactive interview experiences and evaluates users’ responses.",
     technologies: ["React", "JavaScript", "CSS", "FastAPI", "Firebase", "GPT-4o mini", "Whisper"],
@@ -77,30 +81,31 @@ export const projects = [
     number: "03",
     name: "Autonomous Vehicle Tracker",
     category: "AI & Computer Vision",
-    type: "KACST Summer Training Project",
+    type: "Technical Lead & Developer · KACST Summer Training Project",
     description:
       "A computer vision project focused on vehicle tracking, image processing, and AI-based system development.",
-    technologies: ["Python", "ROS2", "OpenCV", "Computer Vision"],
+    technologies: ["Python", "ROS2", "OpenCV", "AprilTag", "Computer Vision"],
     accent: "blue",
     details: [
       "Vehicle tracking using computer vision techniques.",
       "Image processing with OpenCV.",
-      "Exploration of robotics integration using ROS2.",
+      "Real-time vehicle tracking and localization using ROS2 (Humble) and AprilTag.",
+      "Led team coordination and task delegation across hardware-software integration and computer vision pipelines.",
     ],
   },
   {
     number: "04",
     name: "Smart Solutions Portal",
     category: "Government Digital Solutions",
-    type: "Holy Makkah Municipality · In Progress",
+    type: "Frontend Developer · Holy Makkah Municipality · In Progress",
     description:
-      "Contributing to the redesign of administrative interfaces for the Holy Makkah Municipality Smart Solutions Portal, following National Design System (NDS) standards.",
+      "Redesign the administrative interfaces for the Holy Makkah Municipality Smart Solutions Portal, following National Design System (NDS) standards.",
     technologies: ["HTML", "CSS", "JavaScript", "NDS"],
     accent: "plum",
     status: "In Progress",
     details: [
       "Redesigning government portal interfaces and administrative dashboards.",
-      "Applying NDS components and styling standards.",
+      "Standardizing UI components, typography, spacing, and layouts to NDS standards while maintaining existing system workflows.",
       "Improving consistency, usability, and accessibility across interfaces.",
     ],
   },
@@ -152,8 +157,7 @@ export const projects = [
     technologies: ["React", "Vite", "CSS", "Responsive Design", "RTL"],
     accent: "violet",
     status: "Complete",
-    // Replace with your deployed site URL (e.g. https://your-name.netlify.app) once published.
-    liveUrl: "https://github.com/galaod72-ui/Gala-Aldossary---Portfolio",
+    liveUrl: "https://gala-aldossary-portfolio-2nxu.vercel.app",
     image: "/projects/portfolio/portfolio-banner.png",
     details: [
       "Designed a custom visual identity based on my logo palette.",
@@ -238,7 +242,7 @@ export const experience = [
     points: [
       "Supported pilgrims and assisted with field operations across the holy sites during the Hajj season.",
       "Coordinated with field teams and supported day-to-day operational activities.",
-      "Addressed on-site challenges and supported service quality in a fast-paced environment.",
+      "Addressed on-site challenges and supported service quality in a fast-paced, time-sensitive environment.",
     ],
   },
   {
@@ -248,8 +252,8 @@ export const experience = [
     period: "Jun 2025 – Aug 2025",
     points: [
       "Contributed to an AI and Computer Vision project focused on vehicle tracking.",
-      "Applied ROS2 and OpenCV for image processing and system development.",
-      "Collaborated with researchers and engineers on implementing and testing AI-based solutions.",
+      "Applied ROS2 (Humble), OpenCV, and AprilTag for image processing, real-time spatial tracking, and hardware-software integration.",
+      "Collaborated with researchers and engineers at KACST's Future Mobility Institute on implementing and testing AI-based solutions.",
     ],
   },
 ];
@@ -394,15 +398,15 @@ export const translations = {
     skills: [
       {
         title: "تطوير الواجهات",
-        items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS"],
+        items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS", "Vite", "Responsive Design"],
       },
       {
         title: "البرمجيات والواجهة الخلفية",
-        items: ["C#", "Python", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
+        items: ["C#", "Python", "Java", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
       },
       {
         title: "الذكاء الاصطناعي والرؤية الحاسوبية",
-        items: ["Artificial Intelligence", "Google Gemini API", "OpenCV", "Computer Vision"],
+        items: ["Artificial Intelligence", "Google Gemini API", "Google Places API", "OpenCV", "Computer Vision", "ROS2", "AprilTag"],
       },
       {
         title: "تطوير الجوال",
@@ -419,6 +423,10 @@ export const translations = {
       {
         title: "البيانات والإنتاجية",
         items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
+      },
+      {
+        title: "المهارات الشخصية",
+        items: ["حل المشكلات", "التواصل", "العمل الجماعي", "القدرة على التكيف"],
       },
     ],
     experience: [
@@ -442,7 +450,7 @@ export const translations = {
         points: [
           "دعم الحجاج والمساعدة في العمليات الميدانية في المشاعر المقدسة خلال موسم الحج.",
           "التنسيق مع الفرق الميدانية ودعم الأنشطة التشغيلية اليومية.",
-          "معالجة التحديات الميدانية ودعم جودة الخدمة في بيئة سريعة الإيقاع.",
+          "معالجة التحديات الميدانية ودعم جودة الخدمة في بيئة سريعة الإيقاع وحساسة للوقت.",
         ],
       },
       {
@@ -452,15 +460,15 @@ export const translations = {
         period: "يونيو 2025 – أغسطس 2025",
         points: [
           "المساهمة في مشروع للذكاء الاصطناعي والرؤية الحاسوبية يركز على تتبع المركبات.",
-          "تطبيق ROS2 و OpenCV لمعالجة الصور وتطوير النظام.",
-          "التعاون مع الباحثين والمهندسين في تنفيذ واختبار الحلول المعتمدة على الذكاء الاصطناعي.",
+          "تطبيق ROS2 (Humble) و OpenCV و AprilTag لمعالجة الصور والتتبع المكاني اللحظي وتكامل العتاد والبرمجيات.",
+          "التعاون مع الباحثين والمهندسين في معهد المستقبل للتنقل بمدينة الملك عبدالعزيز للعلوم والتقنية في تنفيذ واختبار الحلول المعتمدة على الذكاء الاصطناعي.",
         ],
       },
     ],
     projects: {
       VIORA: {
         category: "محاكي مقابلات بالذكاء الاصطناعي",
-        type: "مشروع التخرج",
+        type: "مشروع التخرج · مطورة واجهات أمامية",
         description:
           "منصة محاكاة مقابلات مدعومة بالذكاء الاصطناعي تقدم تجربة مقابلات تفاعلية وتقيّم إجابات المستخدمين.",
         details: [
@@ -482,23 +490,24 @@ export const translations = {
       },
       "Autonomous Vehicle Tracker": {
         category: "الذكاء الاصطناعي والرؤية الحاسوبية",
-        type: "مشروع التدريب الصيفي في KACST",
+        type: "قائدة تقنية ومطورة · مشروع التدريب الصيفي في KACST",
         description:
           "مشروع رؤية حاسوبية يركز على تتبع المركبات، معالجة الصور، وتطوير الأنظمة الذكية.",
         details: [
           "تتبع المركبات باستخدام تقنيات الرؤية الحاسوبية.",
           "معالجة الصور باستخدام OpenCV.",
-          "استكشاف التكامل مع الروبوتات باستخدام ROS2.",
+          "تتبع وتحديد موقع المركبات لحظيًا باستخدام ROS2 (Humble) و AprilTag.",
+          "قيادة تنسيق الفريق وتوزيع المهام عبر تكامل العتاد والبرمجيات ومسارات الرؤية الحاسوبية.",
         ],
       },
       "Smart Solutions Portal": {
         category: "الحلول الرقمية الحكومية",
-        type: "أمانة العاصمة المقدسة · قيد التنفيذ",
+        type: "مطورة واجهات أمامية · أمانة العاصمة المقدسة · قيد التنفيذ",
         description:
           "المساهمة في إعادة تصميم الواجهات الإدارية لبوابة الحلول الذكية بأمانة العاصمة المقدسة وفق معايير النظام الوطني للتصميم (NDS).",
         details: [
           "إعادة تصميم واجهات البوابة الحكومية ولوحات التحكم الإدارية.",
-          "تطبيق مكونات ومعايير تنسيق NDS.",
+          "توحيد مكونات الواجهة والخطوط والمسافات والتخطيطات وفق معايير NDS مع الحفاظ على مسارات عمل النظام الحالية.",
           "تحسين الاتساق وسهولة الاستخدام وإمكانية الوصول عبر الواجهات.",
         ],
       },

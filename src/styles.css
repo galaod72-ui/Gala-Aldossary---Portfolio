@@ -820,7 +820,19 @@ html[dir="rtl"] .about-quote {
   display: inline-block;
   margin-top: 28px;
   border: 1px solid var(--line-strong);
-  background: var(--paper-2);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .modal-status.status-complete {
+  background: color-mix(in srgb, var(--iris) 22%, var(--surface));
+  border-color: var(--iris-soft);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .modal-status.status-progress {
+  background: var(--lilac);
+  color: #2a2336;
 }
 
 .project-body {
