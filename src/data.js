@@ -1,7 +1,7 @@
 export const profile = {
   name: "Gala Aldossary",
-  role: "Computer Science Graduate",
-  tagline: "Frontend & Software Development | AI Integration",
+  role: "Frontend Developer",
+  tagline: "Computer Science Graduate | AI Integration",
   intro:
     "I build user-centered digital experiences and intelligent applications by combining modern frontend technologies, software development, and artificial intelligence.",
   email: "Galaod72@gmail.com",
@@ -14,11 +14,11 @@ export const profile = {
 export const skills = [
   {
     title: "Frontend Development",
-    items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS", "Vite", "Responsive Design"],
+    items: ["HTML", "CSS", "JavaScript", "React", "Vite", "Responsive Design", "RTL & Bilingual UI", "NDS", "Angular (learning)", "NGXS (learning)"],
   },
   {
     title: "Software & Backend",
-    items: ["C#", "Python", "Java", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
+    items: ["C#", "Python", "REST API Integration"],
   },
   {
     title: "AI & Computer Vision",
@@ -30,58 +30,86 @@ export const skills = [
   },
   {
     title: "Databases & Tools",
-    items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+    items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Vercel", "Docker (learning)"],
   },
   {
     title: "3D & Simulation",
     items: ["Unity", "Blender", "3D Modeling"],
-  },
-  {
-    title: "Data & Productivity",
-    items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
-  },
-  {
-    title: "Soft Skills",
-    items: ["Problem-solving", "Communication", "Teamwork", "Adaptability"],
   },
 ];
 
 export const projects = [
   {
     number: "01",
-    name: "VIORA",
-    category: "AI Interview Simulator",
-    type: "Graduation Project · Frontend Developer",
+    name: "Smart Solutions Portal",
+    category: "Government Digital Solutions",
+    type: "Frontend Developer · Holy Makkah Municipality · 2026 – 2027",
     description:
-      "An AI-powered interview simulation platform that provides interactive interview experiences and evaluates users’ responses.",
-    technologies: ["React", "JavaScript", "CSS", "FastAPI", "Firebase", "GPT-4o mini", "Whisper"],
-    accent: "violet",
+      "Independently redesigning the Holy Makkah Municipality Smart Solutions Portal (11+ main pages with their sub-pages and administrative dashboards) to National Design System (NDS) standards, while preserving the original content and workflows.",
+    technologies: ["HTML", "CSS", "JavaScript", "NDS"],
+    accent: "plum",
+    status: "In Progress",
     details: [
-      "Interactive interview simulation experience.",
-      "Speech-to-text integration using Whisper.",
-      "AI-based response analysis and evaluation.",
+      "Rebuilding complex legacy pages into clean, usable layouts that match NDS specifications in detail.",
+      "Adapted NDS component templates to fit the portal's content and user flows, then standardized them into reusable components shared across all pages.",
+      "Applied consistent typography, spacing, and layouts while keeping existing system workflows intact.",
     ],
   },
   {
     number: "02",
-    name: "SAWWAH",
-    category: "AI-Powered Tourism Application",
-    type: "Technical Lead & Main Developer · StartSmart Competition",
+    name: "VIORA",
+    category: "AI Interview Simulator",
+    type: "Graduation Project · Frontend & Firebase Developer · 2025 – 2026",
     description:
-      "An AI-powered tourism mobile application designed to deliver personalized tourism experiences and location-based discovery.",
-    technologies: ["Flutter", "Dart", "Firebase", "Google Places API", "Google Gemini API", "Cloudflare"],
-    accent: "rose",
+      "An AI-powered interview simulation platform that provides interactive interview experiences and evaluates users’ responses.",
+    technologies: ["React", "Vite", "JavaScript", "CSS", "Firebase Firestore", "FastAPI", "GPT-4o mini", "Whisper"],
+    accent: "violet",
     details: [
-      "AI-powered tourism interactions.",
-      "Location-based services and discovery.",
-      "Mobile application development and Firebase integration.",
+      "Built the platform's complete user interface using React, Vite, JavaScript, and CSS.",
+      "Designed and managed the Firebase Firestore database.",
+      "Interactive interview simulation experience with AI-based response analysis and evaluation (GPT-4o mini).",
+      "Speech-to-text using Whisper, integrated by a teammate on the FastAPI backend.",
     ],
   },
   {
     number: "03",
+    name: "SAWWAH",
+    category: "AI-Powered Tourism Platform",
+    type: "Technical Lead & Frontend Developer · StartSmart Competition · 2026",
+    description:
+      "An AI-powered tourism platform designed to deliver personalized tourism experiences and location-based discovery, launched as a live web link for user testing.",
+    technologies: ["Flutter", "Dart", "Firebase", "Google Places API", "Google Gemini API", "Cloudflare"],
+    accent: "rose",
+    details: [
+      "Designed and built the interfaces and integrated them with Google Gemini API for AI-powered tourism interactions.",
+      "Location-based services and discovery.",
+      "Built with Flutter and Firebase; launched as a live web link for user testing.",
+    ],
+  },
+  {
+    number: "04",
+    name: "Personal Portfolio",
+    category: "Frontend & Design",
+    type: "Personal Project · Main Developer · 2026",
+    description:
+      "A bilingual (English/Arabic) portfolio with RTL support, light/dark themes, and project galleries, designed and built from scratch.",
+    technologies: ["React", "Vite", "CSS", "Responsive Design", "RTL"],
+    accent: "violet",
+    status: "Complete",
+    liveUrl: "https://gala-aldossary-portfolio-2nxu.vercel.app",
+    image: "/projects/portfolio/portfolio-banner.png",
+    details: [
+      "Designed a custom visual identity based on my logo palette.",
+      "Implemented full Arabic/English switching with RTL layout.",
+      "Built accessible modals, galleries, and a light/dark theme.",
+      "Deployed on Vercel.",
+    ],
+  },
+  {
+    number: "05",
     name: "Autonomous Vehicle Tracker",
     category: "AI & Computer Vision",
-    type: "Technical Lead & Developer · KACST Summer Training Project",
+    type: "Technical Lead & Developer · KACST Summer Training Project · 2025",
     description:
       "A computer vision project focused on vehicle tracking, image processing, and AI-based system development.",
     technologies: ["Python", "ROS2", "OpenCV", "AprilTag", "Computer Vision"],
@@ -89,28 +117,12 @@ export const projects = [
     details: [
       "Vehicle tracking using computer vision techniques.",
       "Image processing with OpenCV.",
-      "Real-time vehicle tracking and localization using ROS2 (Humble) and AprilTag.",
-      "Led team coordination and task delegation across hardware-software integration and computer vision pipelines.",
+      "Real-time vehicle tracking and localization using ROS2 (Humble) and AprilTag, detecting tags on the vehicle and plotting its movement path.",
+      "Led a team of 5, coordinating tasks across hardware-software integration and computer vision pipelines; presented in a final demo.",
     ],
   },
   {
-    number: "04",
-    name: "Smart Solutions Portal",
-    category: "Government Digital Solutions",
-    type: "Frontend Developer · Holy Makkah Municipality · In Progress",
-    description:
-      "Redesign the administrative interfaces for the Holy Makkah Municipality Smart Solutions Portal, following National Design System (NDS) standards.",
-    technologies: ["HTML", "CSS", "JavaScript", "NDS"],
-    accent: "plum",
-    status: "In Progress",
-    details: [
-      "Redesigning government portal interfaces and administrative dashboards.",
-      "Standardizing UI components, typography, spacing, and layouts to NDS standards while maintaining existing system workflows.",
-      "Improving consistency, usability, and accessibility across interfaces.",
-    ],
-  },
-  {
-    number: "05",
+    number: "06",
     name: "Mukhtabar | مختبر",
     type: "Academic 3D Simulation Project",
     category: "3D Interactive & Simulation",
@@ -126,7 +138,7 @@ export const projects = [
     ],
   },
   {
-    number: "06",
+    number: "07",
     name: "MRAAP | مرآب",
     type: "System Analysis & Smart Parking Project",
     category: "Smart Mobility & System Design",
@@ -145,24 +157,6 @@ export const projects = [
       "Modeled system workflows and architecture using Use Case, UML Class, Sequence, State, and Activity diagrams.",
       "Designed parking search, reservation, modification/cancellation, extra services, pre-payment and final payment (Apple Pay & Credit Card), and loyalty points flows.",
       "Specified automated entry/exit verification via license plate scanning, barrier control, sensor status monitoring, admin management, and test plans.",
-    ],
-  },
-  {
-    number: "07",
-    name: "Personal Portfolio",
-    category: "Frontend & Design",
-    type: "Personal Project",
-    description:
-      "A bilingual (English/Arabic) portfolio with RTL support, light/dark themes, and project galleries, designed and built from scratch.",
-    technologies: ["React", "Vite", "CSS", "Responsive Design", "RTL"],
-    accent: "violet",
-    status: "Complete",
-    liveUrl: "https://gala-aldossary-portfolio-2nxu.vercel.app",
-    image: "/projects/portfolio/portfolio-banner.png",
-    details: [
-      "Designed a custom visual identity based on my logo palette.",
-      "Implemented full Arabic/English switching with RTL layout.",
-      "Built accessible modals, galleries, and a light/dark theme.",
     ],
   },
 ];
@@ -228,10 +222,10 @@ export const experience = [
     location: "Makkah, Saudi Arabia",
     period: "Aug 2026 – Present",
     points: [
-      "Redesigning government web portals and administrative dashboards using HTML, CSS, and JavaScript, following NDS standards.",
-      "Implementing user-centered and accessible interfaces with a focus on visual consistency and usability.",
-      "Gaining hands-on training in Angular and NGXS for frontend application development.",
-      "Learning Docker and Docker Compose for containerization and development environment management.",
+      "Independently redesigning the Smart Solutions Portal (11+ main pages with their sub-pages and admin dashboards), converting legacy interfaces to the Saudi National Design System (NDS) using HTML, CSS, and JavaScript.",
+      "Rebuilding complex legacy pages into clean, usable layouts while preserving the original content and system workflows, and matching NDS specifications in detail (typography, spacing, components).",
+      "Part of a municipality-wide effort to move all internal systems to NDS.",
+      "Training in Angular and NGXS for frontend development, and learning Docker and Docker Compose for containerization and development environment management.",
     ],
   },
   {
@@ -251,7 +245,7 @@ export const experience = [
     location: "Riyadh, Saudi Arabia",
     period: "Jun 2025 – Aug 2025",
     points: [
-      "Contributed to an AI and Computer Vision project focused on vehicle tracking.",
+      "Contributed to an AI and Computer Vision project focused on vehicle tracking as part of a 5-member trainee team.",
       "Applied ROS2 (Humble), OpenCV, and AprilTag for image processing, real-time spatial tracking, and hardware-software integration.",
       "Collaborated with researchers and engineers at KACST's Future Mobility Institute on implementing and testing AI-based solutions.",
     ],
@@ -288,8 +282,8 @@ export const translations = {
     heroLastName: "الدوسري",
     profile: {
       name: "غلا الدوسري",
-      role: "خريجة علوم حاسب",
-      tagline: "تطوير الواجهات والبرمجيات | تكامل الذكاء الاصطناعي",
+      role: "مطورة واجهات أمامية",
+      tagline: "خريجة علوم حاسب | تكامل الذكاء الاصطناعي",
       intro:
         "أبني تجارب رقمية تركز على المستخدم وتطبيقات ذكية من خلال الجمع بين تقنيات الواجهات الحديثة، تطوير البرمجيات، والذكاء الاصطناعي.",
       location: "مكة المكرمة، المملكة العربية السعودية",
@@ -354,7 +348,7 @@ export const translations = {
     aboutQuoteTag: "تجربة المستخدم · الأنظمة المتكاملة · معايير NDS",
     aboutStory: [
       "خريجة علوم حاسب من جامعة الملك عبدالعزيز بمعدل 4.60/5، تجمع بين هندسة الواجهات وبناء التطبيقات الذكية. أعمل ضمن برنامج تمهير في أمانة العاصمة المقدسة على إعادة تصميم واجهات البوابات ولوحات التحكم وفق معايير النظام الوطني للتصميم (NDS) مع عناية بالتفاصيل والاتساق البصري وسهولة الوصول، إلى جانب خبرتي العملية في الرؤية الحاسوبية وتطوير الأنظمة.",
-      "أهتم بتحويل الأنظمة المعقدة إلى تجارب واضحة ومباشرة؛ سواء في قيادة تطوير تطبيق سواح السياحي المدعوم بالذكاء الاصطناعي وتكامل الخرائط والخدمات السحابية، أو بناء منصة VIORA لمحاكاة المقابلات، أو العمل على تتبع المركبات في KACST. أحب التفاصيل الدقيقة، وأتعلم بسرعة، وأبني حلولًا تخدم المستخدم وتصمد أمام الواقع.",
+      "أهتم بتحويل الأنظمة المعقدة إلى تجارب واضحة ومباشرة؛ سواء في القيادة التقنية لمنصة سواح السياحية المدعومة بالذكاء الاصطناعي وتكامل الخرائط والخدمات السحابية، أو بناء منصة VIORA لمحاكاة المقابلات، أو العمل على تتبع المركبات في KACST. أحب التفاصيل الدقيقة، وأتعلم بسرعة، وأبني حلولًا تخدم المستخدم وتصمد أمام الواقع.",
     ],
     filterAll: "الكل",
     filterAria: "تصفية المشاريع",
@@ -398,11 +392,11 @@ export const translations = {
     skills: [
       {
         title: "تطوير الواجهات",
-        items: ["HTML", "CSS", "JavaScript", "React", "Angular", "NGXS", "Vite", "Responsive Design"],
+        items: ["HTML", "CSS", "JavaScript", "React", "Vite", "Responsive Design", "RTL & Bilingual UI", "NDS", "Angular (قيد التعلم)", "NGXS (قيد التعلم)"],
       },
       {
         title: "البرمجيات والواجهة الخلفية",
-        items: ["C#", "Python", "Java", "ASP.NET Core", "Entity Framework Core", "FastAPI", "REST API Integration"],
+        items: ["C#", "Python", "REST API Integration"],
       },
       {
         title: "الذكاء الاصطناعي والرؤية الحاسوبية",
@@ -414,19 +408,11 @@ export const translations = {
       },
       {
         title: "قواعد البيانات والأدوات",
-        items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Docker"],
+        items: ["SQL", "SQLite", "Firebase Firestore", "Git", "Vercel", "Docker (قيد التعلم)"],
       },
       {
         title: "المحاكاة والرسوم ثلاثية الأبعاد",
         items: ["Unity", "Blender", "3D Modeling"],
-      },
-      {
-        title: "البيانات والإنتاجية",
-        items: ["Microsoft Excel", "Data Analysis", "Microsoft Office"],
-      },
-      {
-        title: "المهارات الشخصية",
-        items: ["حل المشكلات", "التواصل", "العمل الجماعي", "القدرة على التكيف"],
       },
     ],
     experience: [
@@ -436,10 +422,10 @@ export const translations = {
         location: "مكة المكرمة، المملكة العربية السعودية",
         period: "أغسطس 2026 – حتى الآن",
         points: [
-          "إعادة تصميم البوابات الإلكترونية الحكومية ولوحات التحكم الإدارية باستخدام HTML و CSS و JavaScript وفق معايير NDS.",
-          "تنفيذ واجهات تركز على المستخدم وسهولة الوصول مع الاهتمام بالاتساق البصري وقابلية الاستخدام.",
-          "اكتساب خبرة عملية في Angular و NGXS لتطوير تطبيقات الواجهات الأمامية.",
-          "تعلّم Docker و Docker Compose لإدارة الحاويات وبيئات التطوير.",
+          "إعادة تصميم بوابة الحلول الذكية بشكل مستقل (أكثر من 11 صفحة رئيسية مع صفحاتها الفرعية ولوحات التحكم الإدارية) وتحويل الواجهات القديمة إلى النظام الوطني للتصميم (NDS) باستخدام HTML و CSS و JavaScript.",
+          "إعادة بناء الصفحات القديمة المعقدة بتخطيطات واضحة وسهلة الاستخدام مع الحفاظ على المحتوى الأصلي ومسارات عمل النظام، ومطابقة مواصفات NDS بدقة (الخطوط والمسافات والمكونات).",
+          "جزء من جهد على مستوى الأمانة لنقل جميع الأنظمة الداخلية إلى NDS.",
+          "التدرب على Angular و NGXS لتطوير الواجهات الأمامية، وتعلّم Docker و Docker Compose لإدارة الحاويات وبيئات التطوير.",
         ],
       },
       {
@@ -459,7 +445,7 @@ export const translations = {
         location: "الرياض، المملكة العربية السعودية",
         period: "يونيو 2025 – أغسطس 2025",
         points: [
-          "المساهمة في مشروع للذكاء الاصطناعي والرؤية الحاسوبية يركز على تتبع المركبات.",
+          "المساهمة في مشروع للذكاء الاصطناعي والرؤية الحاسوبية يركز على تتبع المركبات ضمن فريق متدربين من 5 أعضاء.",
           "تطبيق ROS2 (Humble) و OpenCV و AprilTag لمعالجة الصور والتتبع المكاني اللحظي وتكامل العتاد والبرمجيات.",
           "التعاون مع الباحثين والمهندسين في معهد المستقبل للتنقل بمدينة الملك عبدالعزيز للعلوم والتقنية في تنفيذ واختبار الحلول المعتمدة على الذكاء الاصطناعي.",
         ],
@@ -468,47 +454,48 @@ export const translations = {
     projects: {
       VIORA: {
         category: "محاكي مقابلات بالذكاء الاصطناعي",
-        type: "مشروع التخرج · مطورة واجهات أمامية",
+        type: "مشروع التخرج · مطورة واجهات أمامية و Firebase · 2025 – 2026",
         description:
           "منصة محاكاة مقابلات مدعومة بالذكاء الاصطناعي تقدم تجربة مقابلات تفاعلية وتقيّم إجابات المستخدمين.",
         details: [
-          "تجربة محاكاة مقابلات تفاعلية.",
-          "تحويل الصوت إلى نص باستخدام Whisper.",
-          "تحليل وتقييم الإجابات بالاعتماد على الذكاء الاصطناعي.",
+          "بناء واجهة المنصة بالكامل باستخدام React و Vite و JavaScript و CSS.",
+          "تصميم وإدارة قاعدة بيانات Firebase Firestore.",
+          "تجربة محاكاة مقابلات تفاعلية مع تحليل وتقييم الإجابات بالاعتماد على الذكاء الاصطناعي (GPT-4o mini).",
+          "تحويل الصوت إلى نص باستخدام Whisper، وتم ربطه من قبل زميل في الواجهة الخلفية FastAPI.",
         ],
       },
       SAWWAH: {
-        category: "تطبيق سياحي مدعوم بالذكاء الاصطناعي",
-        type: "قائدة تقنية ومطورة رئيسية · مسابقة StartSmart",
+        category: "منصة سياحية مدعومة بالذكاء الاصطناعي",
+        type: "قائدة تقنية ومطورة واجهات أمامية · مسابقة StartSmart · 2026",
         description:
-          "تطبيق سياحي للجوال يعتمد على الذكاء الاصطناعي لتقديم تجارب سياحية مخصصة واستكشاف المواقع.",
+          "منصة سياحية تعتمد على الذكاء الاصطناعي لتقديم تجارب سياحية مخصصة واستكشاف المواقع، أُطلقت كرابط مباشر لتجربة المستخدمين.",
         details: [
-          "تفاعلات سياحية مدعومة بالذكاء الاصطناعي.",
+          "تصميم وبناء الواجهات وربطها بـ Google Gemini API لتفاعلات سياحية مدعومة بالذكاء الاصطناعي.",
           "خدمات واستكشاف معتمد على الموقع.",
-          "تطوير تطبيق الجوال والربط مع Firebase.",
+          "بُنيت باستخدام Flutter و Firebase، وأُطلقت كرابط مباشر لتجربة المستخدمين.",
         ],
       },
       "Autonomous Vehicle Tracker": {
         category: "الذكاء الاصطناعي والرؤية الحاسوبية",
-        type: "قائدة تقنية ومطورة · مشروع التدريب الصيفي في KACST",
+        type: "قائدة تقنية ومطورة · مشروع التدريب الصيفي في KACST · 2025",
         description:
           "مشروع رؤية حاسوبية يركز على تتبع المركبات، معالجة الصور، وتطوير الأنظمة الذكية.",
         details: [
           "تتبع المركبات باستخدام تقنيات الرؤية الحاسوبية.",
           "معالجة الصور باستخدام OpenCV.",
-          "تتبع وتحديد موقع المركبات لحظيًا باستخدام ROS2 (Humble) و AprilTag.",
-          "قيادة تنسيق الفريق وتوزيع المهام عبر تكامل العتاد والبرمجيات ومسارات الرؤية الحاسوبية.",
+          "تتبع وتحديد موقع المركبات لحظيًا باستخدام ROS2 (Humble) و AprilTag، مع اكتشاف العلامات على المركبة ورسم مسار حركتها.",
+          "قيادة فريق من 5 أعضاء وتنسيق المهام عبر تكامل العتاد والبرمجيات ومسارات الرؤية الحاسوبية، وتقديم المشروع في عرض نهائي.",
         ],
       },
       "Smart Solutions Portal": {
         category: "الحلول الرقمية الحكومية",
-        type: "مطورة واجهات أمامية · أمانة العاصمة المقدسة · قيد التنفيذ",
+        type: "مطورة واجهات أمامية · أمانة العاصمة المقدسة · 2026 – 2027 · قيد التنفيذ",
         description:
-          "المساهمة في إعادة تصميم الواجهات الإدارية لبوابة الحلول الذكية بأمانة العاصمة المقدسة وفق معايير النظام الوطني للتصميم (NDS).",
+          "إعادة تصميم بوابة الحلول الذكية بأمانة العاصمة المقدسة بشكل مستقل (أكثر من 11 صفحة رئيسية مع صفحاتها الفرعية ولوحات التحكم الإدارية) وفق معايير النظام الوطني للتصميم (NDS) مع الحفاظ على المحتوى ومسارات العمل الأصلية.",
         details: [
-          "إعادة تصميم واجهات البوابة الحكومية ولوحات التحكم الإدارية.",
-          "توحيد مكونات الواجهة والخطوط والمسافات والتخطيطات وفق معايير NDS مع الحفاظ على مسارات عمل النظام الحالية.",
-          "تحسين الاتساق وسهولة الاستخدام وإمكانية الوصول عبر الواجهات.",
+          "إعادة بناء الصفحات القديمة المعقدة بتخطيطات واضحة وسهلة الاستخدام تطابق مواصفات NDS بدقة.",
+          "تكييف قوالب مكونات NDS لتناسب محتوى البوابة ومسارات المستخدم، ثم توحيدها في مكونات قابلة لإعادة الاستخدام عبر جميع الصفحات.",
+          "تطبيق خطوط ومسافات وتخطيطات متسقة مع الحفاظ على مسارات عمل النظام الحالية.",
         ],
       },
       "Mukhtabar | مختبر": {
@@ -537,13 +524,14 @@ export const translations = {
       },
       "Personal Portfolio": {
         category: "تطوير الواجهات والتصميم",
-        type: "مشروع شخصي",
+        type: "مشروع شخصي · مطورة رئيسية · 2026",
         description:
           "موقع بورتفوليو ثنائي اللغة (عربي/إنجليزي) يدعم الاتجاه من اليمين لليسار والوضعين الفاتح والداكن ومعارض الصور، صُمم وبُني من الصفر.",
         details: [
           "تصميم هوية بصرية مخصصة مستوحاة من ألوان الشعار.",
           "تنفيذ التبديل الكامل بين العربية والإنجليزية مع دعم RTL.",
           "بناء نوافذ منبثقة ومعارض صور ووضع فاتح/داكن بسهولة وصول.",
+          "نشر الموقع على Vercel.",
         ],
       },
     },
